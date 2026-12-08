@@ -1,5 +1,16 @@
 # @supabase/pg-delta
 
+## 1.0.0-alpha.63
+
+### Patch Changes
+
+- f0b18a3: Speed up planning changes that alter many objects depending on another altered object, such as a schema's owner changing along with its tables: the ordering check now reuses one dependency map instead of rebuilding it for every object. Plans are unchanged.
+- 3819448: Speed up planning schemas that create many objects: default-privilege facts are now collected once per plan instead of once for each created object.
+- Updated dependencies [fb838c9]
+- Updated dependencies [2591f8a]
+- Updated dependencies [98b4abf]
+  - @supabase/pg-topo@1.0.0-alpha.10
+
 ## 1.0.0-alpha.62
 
 ### Minor Changes
